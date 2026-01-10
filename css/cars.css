@@ -210,37 +210,37 @@ button{
 }
 
 .card1{
-    background-image: url(/images/hornet.jpg);
+    background-image: url(images/hornet.jpg);
     background-repeat: no-repeat;
     background-size: contain;
 }
 
 .card2{
-    background-image: url(/images/durango.jpg);
+    background-image: url(images/durango.jpg);
     background-repeat: no-repeat;
     background-size: contain;
 }
 
 .card3{
-  background-image: url(/images/charger1.jpg);
+  background-image: url(images/charger1.jpg);
   background-repeat: no-repeat;
   background-size: contain;
 }
 
 .card4{
-  background-image: url(/images/DEMON122.jpg);
+  background-image: url(images/DEMON122.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
 .card5{
-  background-image: url(/images/daytonaev.jpg);
+  background-image: url(images/daytonaev.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
 .card6{
-  background-image: url(/images/hellcar.jpg);
+  background-image: url(images/hellcar.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }

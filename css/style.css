@@ -74,7 +74,7 @@ span{
 }
 
 .sec2{
-    background-image: url(/images/my26-dodge-charger-vlp-hero-thumb-desktop.jpg);
+    background-image: url(images/my26-dodge-charger-vlp-hero-thumb-desktop.jpg);
     background-size:cover;
     background-repeat: no-repeat;
     height: 530px;
@@ -107,11 +107,11 @@ span{
     height: 700px;
     background-repeat: no-repeat;
     background-size: contain;
-    background-image: url(/images/New\ Project.png);
+    background-image: url(images/New/Project.png);
 }
 
 .main-header{
-    background-image: url(/images/my26-dodge-charger-bhp-hero-thumb-desktop.jpeg);
+    background-image: url(images/my26-dodge-charger-bhp-hero-thumb-desktop.jpeg);
     height: 550px;
     background-repeat: no-repeat;
     background-size: cover;
@@ -149,14 +149,14 @@ button{
 }
 
 .demon{
-    background-image: url(/images/007-2023-dodge-srt-challenger-demon-170-left-rear.jpg);
+    background-image: url(images/007-2023-dodge-srt-challenger-demon-170-left-rear.jpg);
     height: 700px;
     background-repeat: no-repeat;
     background-size: cover;
 }
 
 .demon2{
-    background-image: url(/images/016-dodge-demon-170-launch-wheelie.jpg);
+    background-image: url(images/016-dodge-demon-170-launch-wheelie.jpg);
     height: 700px;
     background-repeat: no-repeat;
     background-size: cover;
@@ -215,7 +215,7 @@ button{
 }
 
 .pics{
-    background-image: url(/images/qwerty.jpg);
+    background-image: url(images/qwerty.jpg);
     height: 600px;
     background-repeat: no-repeat;
     background-size: cover;

@@ -1,10 +1,38 @@
-# Dodge-Unofficial-Website
-This is a fan made copy of Dodge's Website.
+# 🚗 Dodge Unofficial Website
 
-This Website is a part of our ICT Project (Batch 2025).
-We have created this website in which you get information about Dodge's Vehicles, the history of Dodge, and the Contact Information along with a contact form, and a Cars section where you can add cars to cart and then later checkout it.
+![Top Language](https://img.shields.io/github/languages/top/dawood-jibran/Dodge-Unofficial-Website)
+![Repo Size](https://img.shields.io/github/repo-size/dawood-jibran/Dodge-Unofficial-Website)
+![Last Commit](https://img.shields.io/github/last-commit/dawood-jibran/Dodge-Unofficial-Website)
 
-Website Created by:
-1- Muhammad Dawood (25F-3002)
-2-Muhammad Dawood Khalid  (25F-3060)
-3- Faisal Ali (25F-3078)
+A **fan-made Dodge car brand website** created as my **ICT final project** at FAST NUCES (Faisalabad Campus).  
+It showcases vehicle information, history, a contact form, and a simple cars section.
+
+---
+
+## 🌐 Live Demo
+👉 [Click to visit live site](https://dawood-jibran.github.io/Dodge-Unofficial-Website/)
+
+---
+
+## 🛠️ Technologies Used
+- **HTML5** — Website structure  
+- **CSS3** — Styling & layout  
+- **JavaScript** — Interactive behavior  
+
+---
+
+## 📌 Features
+- Navigation menu  
+- Vehicles section with images  
+- Contact form  
+- Simple car selection  
+- Clean layout and responsive basics  
+
+---
+
+## 📸 Screenshot
+![Homepage Screenshot](images/screenshot.png)
+
+---
+
+## 📁 Folder Structure

@@ -10,7 +10,7 @@ A minimalist, multi-page redesign of our **IICT final project** (FAST-NUCES, Chi
 
 ## Live Demo
 
-**dawood-jibran.github.io/Dodge-3D-Showroom**
+**[dawood-jibran.github.io/Dodge-3D-Showroom/]**
 
 ## Highlights
 
